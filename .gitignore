@@ -1,0 +1,18 @@
+Compiled simulation output from Icarus Verilog
+*.out
+*.vvp
+
+Waveform files
+*.vcd
+
+Vivado generated files and folders
+*.log
+*.jou
+*.wdb
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.srcs/
+*.runs/
+*.sim/
